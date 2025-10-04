@@ -1,0 +1,28 @@
+{
+  "file_scanned": "d:\\task10\\test\\djan.py",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "django_models_should_define_a_str_method",
+      "message": "Django models should define a \"__str__\" method",
+      "node": "ClassDef.Book",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 21,
+      "column": 0,
+      "severity": "Major"
+    },
+    {
+      "rule_id": "django_models_should_define_a_str_method",
+      "message": "Django models should define a \"__str__\" method",
+      "node": "ClassDef.Author",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 29,
+      "column": 0,
+      "severity": "Major"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "file_scanned": "D:\\task10\\test\\test_function_naming.py",
+  "vulnerabilities_found": 4,
+  "findings": [
+    {
+      "rule_id": "functions_and_methods_should_not_be_empty",
+      "message": "Functions and methods should not be empty",
+      "node": "FunctionDef.BadFunctionName",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 4,
+      "column": 0,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "functions_and_methods_should_not_be_empty",
+      "message": "Functions and methods should not be empty",
+      "node": "FunctionDef.good_function_name",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 7,
+      "column": 0,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "function_names_should_comply_with_a_naming_convention",
+      "message": "Function names should comply with a naming convention",
+      "node": "FunctionDef.BadFunctionName",
+      "property_path": [
+        "name"
+      ],
+      "value": "BadFunctionName",
+      "status": "violation",
+      "line": 4,
+      "column": 0,
+      "severity": "Major"
+    },
+    {
+      "rule_id": "function_names_should_comply_with_a_naming_convention",
+      "message": "Function names should comply with a naming convention",
+      "node": "FunctionDef.AnotherBadOne",
+      "property_path": [
+        "name"
+      ],
+      "value": "AnotherBadOne",
+      "status": "violation",
+      "line": 10,
+      "column": 0,
+      "severity": "Major"
+    }
+  ]
+}

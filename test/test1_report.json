@@ -1,0 +1,129 @@
+{
+  "file_scanned": "D:\\task10\\test\\test1.py",
+  "vulnerabilities_found": 11,
+  "findings": [
+    {
+      "rule_id": "a_reason_should_be_provided_when_skipping_a_test",
+      "message": "A reason should be provided when skipping a test",
+      "node": "FunctionDef.test_without_reason",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 83,
+      "column": 0,
+      "severity": "Major"
+    },
+    {
+      "rule_id": "cipher_block_chaining_ivs_should_be_unpredictable",
+      "message": "Cipher Block Chaining IVs should be unpredictable",
+      "node": "Constant.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 48,
+      "column": 14,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "functions_and_methods_should_not_be_empty",
+      "message": "Functions and methods should not be empty",
+      "node": "FunctionDef.BadFunctionName",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 73,
+      "column": 0,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "functions_and_methods_should_not_be_empty",
+      "message": "Functions and methods should not be empty",
+      "node": "FunctionDef.another_BadName",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 76,
+      "column": 0,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "functions_and_methods_should_not_be_empty",
+      "message": "Functions and methods should not be empty",
+      "node": "FunctionDef.test_without_reason",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 83,
+      "column": 0,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "functions_and_methods_should_not_be_empty",
+      "message": "Functions and methods should not be empty",
+      "node": "FunctionDef.test_with_reason",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 87,
+      "column": 0,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "function_names_should_comply_with_a_naming_convention",
+      "message": "Function names should comply with a naming convention",
+      "node": "FunctionDef.BadFunctionName",
+      "property_path": [
+        "name"
+      ],
+      "value": "BadFunctionName",
+      "status": "violation",
+      "line": 73,
+      "column": 0,
+      "severity": "Major"
+    },
+    {
+      "rule_id": "tests_should_be_skipped_explicitly",
+      "message": "Tests should be skipped explicitly",
+      "node": "FunctionDef.test_without_reason",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 83,
+      "column": 0,
+      "severity": "Minor"
+    },
+    {
+      "rule_id": "using_hardcoded_ip_addresses_is_securitysensitive",
+      "message": "Using hardcoded IP addresses is security-sensitive",
+      "node": "Constant.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 25,
+      "column": 16,
+      "severity": "Minor"
+    },
+    {
+      "rule_id": "using_hardcoded_ip_addresses_is_securitysensitive",
+      "message": "Using hardcoded IP addresses is security-sensitive",
+      "node": "Constant.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 26,
+      "column": 16,
+      "severity": "Minor"
+    },
+    {
+      "rule_id": "using_hardcoded_ip_addresses_is_securitysensitive",
+      "message": "Using hardcoded IP addresses is security-sensitive",
+      "node": "Constant.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 27,
+      "column": 13,
+      "severity": "Minor"
+    }
+  ]
+}

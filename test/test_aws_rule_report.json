@@ -1,0 +1,45 @@
+{
+  "file_scanned": "D:\\task10\\test\\test_aws_rule.py",
+  "vulnerabilities_found": 3,
+  "findings": [
+    {
+      "rule_id": "aws_cloudwatch_metrics_namespace_should_not_begin_with_aws",
+      "message": "AWS CloudWatch metrics namespace should not begin with `AWS/`",
+      "node": "Constant.anonymous",
+      "property_path": [
+        "value"
+      ],
+      "value": "AWS/EC2",
+      "status": "violation",
+      "line": 5,
+      "column": 12,
+      "severity": "Major"
+    },
+    {
+      "rule_id": "aws_cloudwatch_metrics_namespace_should_not_begin_with_aws",
+      "message": "AWS CloudWatch metrics namespace should not begin with `AWS/`",
+      "node": "Constant.anonymous",
+      "property_path": [
+        "value"
+      ],
+      "value": "AWS/Lambda",
+      "status": "violation",
+      "line": 8,
+      "column": 19,
+      "severity": "Major"
+    },
+    {
+      "rule_id": "aws_cloudwatch_metrics_namespace_should_not_begin_with_aws",
+      "message": "AWS CloudWatch metrics namespace should not begin with `AWS/`",
+      "node": "Constant.anonymous",
+      "property_path": [
+        "value"
+      ],
+      "value": "AWS/CustomMetrics",
+      "status": "violation",
+      "line": 14,
+      "column": 16,
+      "severity": "Major"
+    }
+  ]
+}

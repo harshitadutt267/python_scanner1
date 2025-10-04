@@ -1,0 +1,58 @@
+{
+  "file_scanned": "D:\\task10\\test\\test_iam_policy.py",
+  "vulnerabilities_found": 4,
+  "findings": [
+    {
+      "rule_id": "aws_iam_policies_should_limit_the_scope_of_permissions_given",
+      "message": "AWS IAM policies should limit the scope of permissions given",
+      "node": "Constant.anonymous",
+      "property_path": [
+        "value"
+      ],
+      "value": "*",
+      "status": "violation",
+      "line": 6,
+      "column": 14,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "aws_iam_policies_should_limit_the_scope_of_permissions_given",
+      "message": "AWS IAM policies should limit the scope of permissions given",
+      "node": "Constant.anonymous",
+      "property_path": [
+        "value"
+      ],
+      "value": "*",
+      "status": "violation",
+      "line": 13,
+      "column": 16,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "aws_iam_policies_should_limit_the_scope_of_permissions_given",
+      "message": "AWS IAM policies should limit the scope of permissions given",
+      "node": "Constant.anonymous",
+      "property_path": [
+        "value"
+      ],
+      "value": "*",
+      "status": "violation",
+      "line": 18,
+      "column": 14,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "aws_iam_policies_should_limit_the_scope_of_permissions_given",
+      "message": "AWS IAM policies should limit the scope of permissions given",
+      "node": "Constant.anonymous",
+      "property_path": [
+        "value"
+      ],
+      "value": "*",
+      "status": "violation",
+      "line": 19,
+      "column": 16,
+      "severity": "Critical"
+    }
+  ]
+}

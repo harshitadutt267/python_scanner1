@@ -1,0 +1,61 @@
+{
+  "file_scanned": "D:\\task10\\test\\exec.py",
+  "vulnerabilities_found": 5,
+  "findings": [
+    {
+      "rule_id": "dynamically_executing_code_is_securitysensitive",
+      "message": "Dynamically executing code is security-sensitive",
+      "node": "Call.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 7,
+      "column": 0,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "dynamically_executing_code_is_securitysensitive",
+      "message": "Dynamically executing code is security-sensitive",
+      "node": "Call.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 11,
+      "column": 9,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "dynamically_executing_code_is_securitysensitive",
+      "message": "Dynamically executing code is security-sensitive",
+      "node": "Call.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 14,
+      "column": 16,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "dynamically_executing_code_is_securitysensitive",
+      "message": "Dynamically executing code is security-sensitive",
+      "node": "Call.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 15,
+      "column": 0,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "dynamically_executing_code_is_securitysensitive",
+      "message": "Dynamically executing code is security-sensitive",
+      "node": "Call.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 19,
+      "column": 18,
+      "severity": "Critical"
+    }
+  ]
+}

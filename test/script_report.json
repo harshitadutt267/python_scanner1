@@ -1,0 +1,149 @@
+{
+  "file_scanned": "D:\\task10\\test\\script.py",
+  "vulnerabilities_found": 13,
+  "findings": [
+    {
+      "rule_id": "all_code_should_be_reachable",
+      "message": "All code should be reachable",
+      "node": "FunctionDef.unreachable_code_example",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 38,
+      "column": 0,
+      "severity": "Major"
+    },
+    {
+      "rule_id": "a_reason_should_be_provided_when_skipping_a_test",
+      "message": "A reason should be provided when skipping a test",
+      "node": "FunctionDef.test_something",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 59,
+      "column": 0,
+      "severity": "Major"
+    },
+    {
+      "rule_id": "dynamically_executing_code_is_securitysensitive",
+      "message": "Dynamically executing code is security-sensitive",
+      "node": "Call.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 95,
+      "column": 0,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "flask_secret_keys_should_not_be_disclosed",
+      "message": "Flask secret keys should not be disclosed",
+      "node": "Assign.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 69,
+      "column": 0,
+      "severity": "Blocker"
+    },
+    {
+      "rule_id": "functions_and_methods_should_not_be_empty",
+      "message": "Functions and methods should not be empty",
+      "node": "FunctionDef.empty_function",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 34,
+      "column": 0,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "functions_and_methods_should_not_be_empty",
+      "message": "Functions and methods should not be empty",
+      "node": "FunctionDef.bad_method",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 90,
+      "column": 4,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "functions_should_use_return_consistently",
+      "message": "Functions should use \"return\" consistently",
+      "node": "FunctionDef.check_number",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 4,
+      "column": 0,
+      "severity": "Major"
+    },
+    {
+      "rule_id": "functions_should_use_return_consistently",
+      "message": "Functions should use \"return\" consistently",
+      "node": "FunctionDef.another_inconsistent_function",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 12,
+      "column": 0,
+      "severity": "Major"
+    },
+    {
+      "rule_id": "functions_should_use_return_consistently",
+      "message": "Functions should use \"return\" consistently",
+      "node": "FunctionDef.unreachable_code_example",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 38,
+      "column": 0,
+      "severity": "Major"
+    },
+    {
+      "rule_id": "init_should_not_return_a_value",
+      "message": "\"__init__\" should not return a value",
+      "node": "FunctionDef.__init__",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 78,
+      "column": 4,
+      "severity": "Blocker"
+    },
+    {
+      "rule_id": "tests_should_be_skipped_explicitly",
+      "message": "Tests should be skipped explicitly",
+      "node": "FunctionDef.test_something",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 59,
+      "column": 0,
+      "severity": "Minor"
+    },
+    {
+      "rule_id": "using_hardcoded_ip_addresses_is_securitysensitive",
+      "message": "Using hardcoded IP addresses is security-sensitive",
+      "node": "Constant.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 25,
+      "column": 12,
+      "severity": "Minor"
+    },
+    {
+      "rule_id": "using_hardcoded_ip_addresses_is_securitysensitive",
+      "message": "Using hardcoded IP addresses is security-sensitive",
+      "node": "Constant.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 26,
+      "column": 13,
+      "severity": "Minor"
+    }
+  ]
+}

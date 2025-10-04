@@ -1,0 +1,39 @@
+{
+  "file_scanned": "D:\\task10\\test\\flask.py",
+  "vulnerabilities_found": 3,
+  "findings": [
+    {
+      "rule_id": "flask_secret_keys_should_not_be_disclosed",
+      "message": "Flask secret keys should not be disclosed",
+      "node": "Assign.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 9,
+      "column": 0,
+      "severity": "Blocker"
+    },
+    {
+      "rule_id": "flask_secret_keys_should_not_be_disclosed",
+      "message": "Flask secret keys should not be disclosed",
+      "node": "Assign.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 12,
+      "column": 0,
+      "severity": "Blocker"
+    },
+    {
+      "rule_id": "flask_secret_keys_should_not_be_disclosed",
+      "message": "Flask secret keys should not be disclosed",
+      "node": "Assign.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 15,
+      "column": 0,
+      "severity": "Blocker"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "file_scanned": "d:\\task10\\test\\test4.py",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "calls_should_not_be_made_to_noncallable_values",
+      "message": "Calls should not be made to non-callable values",
+      "node": "Call.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 5,
+      "column": 0,
+      "severity": "Blocker"
+    }
+  ]
+}

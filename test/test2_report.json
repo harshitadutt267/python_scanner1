@@ -1,0 +1,17 @@
+{
+  "file_scanned": "D:\\task10\\test\\test2.py",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "cipher_block_chaining_ivs_should_be_unpredictable",
+      "message": "Cipher Block Chaining IVs should be unpredictable",
+      "node": "Constant.anonymous",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 47,
+      "column": 19,
+      "severity": "Critical"
+    }
+  ]
+}

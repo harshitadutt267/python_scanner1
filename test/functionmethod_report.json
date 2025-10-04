@@ -1,0 +1,28 @@
+{
+  "file_scanned": "D:\\task10\\test\\functionmethod.py",
+  "vulnerabilities_found": 2,
+  "findings": [
+    {
+      "rule_id": "functions_and_methods_should_not_be_empty",
+      "message": "Functions and methods should not be empty",
+      "node": "FunctionDef.do_nothing",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 4,
+      "column": 0,
+      "severity": "Critical"
+    },
+    {
+      "rule_id": "functions_and_methods_should_not_be_empty",
+      "message": "Functions and methods should not be empty",
+      "node": "FunctionDef.method_nothing",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 10,
+      "column": 4,
+      "severity": "Critical"
+    }
+  ]
+}

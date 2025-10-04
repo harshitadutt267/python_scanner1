@@ -1,0 +1,17 @@
+{
+  "file_scanned": "D:\\task10\\test\\sample.py",
+  "vulnerabilities_found": 1,
+  "findings": [
+    {
+      "rule_id": "a_field_should_not_duplicate_the_name_of_its_containing_class",
+      "message": "A field should not duplicate the name of its containing class",
+      "node": "ClassDef.Person",
+      "property_path": [],
+      "value": null,
+      "status": "violation",
+      "line": 3,
+      "column": 0,
+      "severity": "Major"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "file_scanned": "D:\\task10\\test\\test_lambda_tmp.py",
+  "vulnerabilities_found": 4,
+  "findings": [
+    {
+      "rule_id": "aws_lambda_handlers_should_clean_up_temporary_files_in_tmp_directory",
+      "message": "AWS Lambda handlers should clean up temporary files in /tmp directory",
+      "node": "Constant.anonymous",
+      "property_path": [
+        "value"
+      ],
+      "value": "/tmp/my_temp_file.txt",
+      "status": "violation",
+      "line": 9,
+      "column": 16,
+      "severity": "Major"
+    },
+    {
+      "rule_id": "aws_lambda_handlers_should_clean_up_temporary_files_in_tmp_directory",
+      "message": "AWS Lambda handlers should clean up temporary files in /tmp directory",
+      "node": "Constant.anonymous",
+      "property_path": [
+        "value"
+      ],
+      "value": "/tmp/lambda.log",
+      "status": "violation",
+      "line": 14,
+      "column": 15,
+      "severity": "Major"
+    },
+    {
+      "rule_id": "aws_lambda_handlers_should_clean_up_temporary_files_in_tmp_directory",
+      "message": "AWS Lambda handlers should clean up temporary files in /tmp directory",
+      "node": "Constant.anonymous",
+      "property_path": [
+        "value"
+      ],
+      "value": "/tmp",
+      "status": "violation",
+      "line": 19,
+      "column": 15,
+      "severity": "Major"
+    },
+    {
+      "rule_id": "aws_lambda_handlers_should_clean_up_temporary_files_in_tmp_directory",
+      "message": "AWS Lambda handlers should clean up temporary files in /tmp directory",
+      "node": "Constant.anonymous",
+      "property_path": [
+        "value"
+      ],
+      "value": "/tmp/cache/data.json",
+      "status": "violation",
+      "line": 36,
+      "column": 17,
+      "severity": "Major"
+    }
+  ]
+}
